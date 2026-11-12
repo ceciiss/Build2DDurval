@@ -1,0 +1,1014 @@
+fileFormatVersion: 2
+guid: 5a5286b61e78cc641be31cca0d010903
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -8325927139631734465
+    second: spritesheet_personagem_0
+  - first:
+      213: 65644396870255430
+    second: spritesheet_personagem_1
+  - first:
+      213: 3904016840559126995
+    second: spritesheet_personagem_2
+  - first:
+      213: 27261123104179624
+    second: spritesheet_personagem_3
+  - first:
+      213: 8729973733349915163
+    second: spritesheet_personagem_4
+  - first:
+      213: 4678646542776857316
+    second: spritesheet_personagem_5
+  - first:
+      213: 5864148661936522537
+    second: spritesheet_personagem_6
+  - first:
+      213: -2819843764406674616
+    second: spritesheet_personagem_7
+  - first:
+      213: -6583665645401564028
+    second: spritesheet_personagem_8
+  - first:
+      213: 8477419860720501325
+    second: spritesheet_personagem_9
+  - first:
+      213: -1088391760988900657
+    second: spritesheet_personagem_10
+  - first:
+      213: -3405316158500194906
+    second: spritesheet_personagem_11
+  - first:
+      213: -8330408442526477077
+    second: spritesheet_personagem_12
+  - first:
+      213: -2275374821905446113
+    second: spritesheet_personagem_13
+  - first:
+      213: -8245531181757568148
+    second: spritesheet_personagem_14
+  - first:
+      213: 840304961991540831
+    second: spritesheet_personagem_15
+  - first:
+      213: 4192013593880744961
+    second: spritesheet_personagem_16
+  - first:
+      213: -6412718394613055157
+    second: spritesheet_personagem_17
+  - first:
+      213: -5851643033225875139
+    second: spritesheet_personagem_18
+  - first:
+      213: 7055205850307198614
+    second: spritesheet_personagem_19
+  - first:
+      213: 6131222584442790395
+    second: spritesheet_personagem_20
+  - first:
+      213: -8750593640517256999
+    second: spritesheet_personagem_21
+  - first:
+      213: -8344499381434874683
+    second: spritesheet_personagem_22
+  - first:
+      213: 7626126327933734669
+    second: spritesheet_personagem_23
+  - first:
+      213: -5227183514769714162
+    second: spritesheet_personagem_24
+  - first:
+      213: -6909470699616159555
+    second: spritesheet_personagem_25
+  - first:
+      213: 328685226098836933
+    second: spritesheet_personagem_26
+  - first:
+      213: 1480150379336549213
+    second: spritesheet_personagem_27
+  - first:
+      213: 5777738658392360022
+    second: spritesheet_personagem_28
+  - first:
+      213: 8003139476631853050
+    second: spritesheet_personagem_29
+  - first:
+      213: 2943932148043526608
+    second: spritesheet_personagem_30
+  - first:
+      213: -8437395346404876824
+    second: spritesheet_personagem_31
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: iOS
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: VisionOS
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: tvOS
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: spritesheet_personagem_0
+      rect:
+        serializedVersion: 2
+        x: 19
+        y: 245
+        width: 39
+        height: 57
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f316770116d547c80800000000000000
+      internalID: -8325927139631734465
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spritesheet_personagem_1
+      rect:
+        serializedVersion: 2
+        x: 99
+        y: 245
+        width: 39
+        height: 57
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 64342fc2b3739e000800000000000000
+      internalID: 65644396870255430
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spritesheet_personagem_2
+      rect:
+        serializedVersion: 2
+        x: 179
+        y: 245
+        width: 40
+        height: 56
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3d96ba2d1aadd2630800000000000000
+      internalID: 3904016840559126995
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spritesheet_personagem_3
+      rect:
+        serializedVersion: 2
+        x: 259
+        y: 245
+        width: 40
+        height: 56
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8a58dc6d8d9d06000800000000000000
+      internalID: 27261123104179624
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spritesheet_personagem_4
+      rect:
+        serializedVersion: 2
+        x: 339
+        y: 245
+        width: 40
+        height: 55
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b1affca6bd8172970800000000000000
+      internalID: 8729973733349915163
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spritesheet_personagem_5
+      rect:
+        serializedVersion: 2
+        x: 419
+        y: 245
+        width: 40
+        height: 55
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4e2f2dbfd34ede040800000000000000
+      internalID: 4678646542776857316
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spritesheet_personagem_6
+      rect:
+        serializedVersion: 2
+        x: 499
+        y: 245
+        width: 39
+        height: 57
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9250fc07324a16150800000000000000
+      internalID: 5864148661936522537
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spritesheet_personagem_7
+      rect:
+        serializedVersion: 2
+        x: 579
+        y: 245
+        width: 39
+        height: 57
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 84b90745907edd8d0800000000000000
+      internalID: -2819843764406674616
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spritesheet_personagem_8
+      rect:
+        serializedVersion: 2
+        x: 15
+        y: 165
+        width: 44
+        height: 56
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 48c95ed2afe12a4a0800000000000000
+      internalID: -6583665645401564028
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spritesheet_personagem_9
+      rect:
+        serializedVersion: 2
+        x: 95
+        y: 165
+        width: 44
+        height: 56
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d424612b278d5a570800000000000000
+      internalID: 8477419860720501325
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spritesheet_personagem_10
+      rect:
+        serializedVersion: 2
+        x: 175
+        y: 165
+        width: 43
+        height: 57
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fc27bcdb57145e0f0800000000000000
+      internalID: -1088391760988900657
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spritesheet_personagem_11
+      rect:
+        serializedVersion: 2
+        x: 255
+        y: 165
+        width: 42
+        height: 57
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6a5b2b8fef2edb0d0800000000000000
+      internalID: -3405316158500194906
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spritesheet_personagem_12
+      rect:
+        serializedVersion: 2
+        x: 335
+        y: 165
+        width: 43
+        height: 56
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: be45b4d68a1746c80800000000000000
+      internalID: -8330408442526477077
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spritesheet_personagem_13
+      rect:
+        serializedVersion: 2
+        x: 415
+        y: 165
+        width: 42
+        height: 56
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f1b4579a7ae3c60e0800000000000000
+      internalID: -2275374821905446113
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spritesheet_personagem_14
+      rect:
+        serializedVersion: 2
+        x: 495
+        y: 165
+        width: 43
+        height: 57
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c6beeeea31df19d80800000000000000
+      internalID: -8245531181757568148
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spritesheet_personagem_15
+      rect:
+        serializedVersion: 2
+        x: 575
+        y: 165
+        width: 44
+        height: 57
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f50018a29ec59ab00800000000000000
+      internalID: 840304961991540831
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spritesheet_personagem_16
+      rect:
+        serializedVersion: 2
+        x: 22
+        y: 85
+        width: 34
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 104ded447260d2a30800000000000000
+      internalID: 4192013593880744961
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spritesheet_personagem_17
+      rect:
+        serializedVersion: 2
+        x: 100
+        y: 86
+        width: 39
+        height: 68
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b41c97c98927107a0800000000000000
+      internalID: -6412718394613055157
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spritesheet_personagem_18
+      rect:
+        serializedVersion: 2
+        x: 180
+        y: 91
+        width: 41
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d31be242aa9cacea0800000000000000
+      internalID: -5851643033225875139
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spritesheet_personagem_19
+      rect:
+        serializedVersion: 2
+        x: 259
+        y: 95
+        width: 43
+        height: 56
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 69e71dc375029e160800000000000000
+      internalID: 7055205850307198614
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spritesheet_personagem_20
+      rect:
+        serializedVersion: 2
+        x: 339
+        y: 96
+        width: 44
+        height: 55
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bf1a098b47a761550800000000000000
+      internalID: 6131222584442790395
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spritesheet_personagem_21
+      rect:
+        serializedVersion: 2
+        x: 417
+        y: 89
+        width: 38
+        height: 68
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9d83d235275af8680800000000000000
+      internalID: -8750593640517256999
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spritesheet_personagem_22
+      rect:
+        serializedVersion: 2
+        x: 498
+        y: 86
+        width: 40
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5c48b1d0602623c80800000000000000
+      internalID: -8344499381434874683
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spritesheet_personagem_23
+      rect:
+        serializedVersion: 2
+        x: 581
+        y: 85
+        width: 45
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d0f8eb48d7175d960800000000000000
+      internalID: 7626126327933734669
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spritesheet_personagem_24
+      rect:
+        serializedVersion: 2
+        x: 14
+        y: 5
+        width: 40
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e049f52c9405577b0800000000000000
+      internalID: -5227183514769714162
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spritesheet_personagem_25
+      rect:
+        serializedVersion: 2
+        x: 92
+        y: 5
+        width: 41
+        height: 55
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: db8b863b101ac10a0800000000000000
+      internalID: -6909470699616159555
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spritesheet_personagem_26
+      rect:
+        serializedVersion: 2
+        x: 173
+        y: 5
+        width: 43
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5c54a80c879bf8400800000000000000
+      internalID: 328685226098836933
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spritesheet_personagem_27
+      rect:
+        serializedVersion: 2
+        x: 253
+        y: 5
+        width: 55
+        height: 61
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d53c3868dec8a8410800000000000000
+      internalID: 1480150379336549213
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spritesheet_personagem_28
+      rect:
+        serializedVersion: 2
+        x: 333
+        y: 5
+        width: 64
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 654c482b2b6ae2050800000000000000
+      internalID: 5777738658392360022
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spritesheet_personagem_29
+      rect:
+        serializedVersion: 2
+        x: 414
+        y: 5
+        width: 60
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: af71c8893fcd01f60800000000000000
+      internalID: 8003139476631853050
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spritesheet_personagem_30
+      rect:
+        serializedVersion: 2
+        x: 497
+        y: 5
+        width: 53
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0d1bcf6e0b2fad820800000000000000
+      internalID: 2943932148043526608
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spritesheet_personagem_31
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 5
+        width: 51
+        height: 56
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8edd00cb2a958ea80800000000000000
+      internalID: -8437395346404876824
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      spritesheet_personagem_0: -8325927139631734465
+      spritesheet_personagem_1: 65644396870255430
+      spritesheet_personagem_10: -1088391760988900657
+      spritesheet_personagem_11: -3405316158500194906
+      spritesheet_personagem_12: -8330408442526477077
+      spritesheet_personagem_13: -2275374821905446113
+      spritesheet_personagem_14: -8245531181757568148
+      spritesheet_personagem_15: 840304961991540831
+      spritesheet_personagem_16: 4192013593880744961
+      spritesheet_personagem_17: -6412718394613055157
+      spritesheet_personagem_18: -5851643033225875139
+      spritesheet_personagem_19: 7055205850307198614
+      spritesheet_personagem_2: 3904016840559126995
+      spritesheet_personagem_20: 6131222584442790395
+      spritesheet_personagem_21: -8750593640517256999
+      spritesheet_personagem_22: -8344499381434874683
+      spritesheet_personagem_23: 7626126327933734669
+      spritesheet_personagem_24: -5227183514769714162
+      spritesheet_personagem_25: -6909470699616159555
+      spritesheet_personagem_26: 328685226098836933
+      spritesheet_personagem_27: 1480150379336549213
+      spritesheet_personagem_28: 5777738658392360022
+      spritesheet_personagem_29: 8003139476631853050
+      spritesheet_personagem_3: 27261123104179624
+      spritesheet_personagem_30: 2943932148043526608
+      spritesheet_personagem_31: -8437395346404876824
+      spritesheet_personagem_4: 8729973733349915163
+      spritesheet_personagem_5: 4678646542776857316
+      spritesheet_personagem_6: 5864148661936522537
+      spritesheet_personagem_7: -2819843764406674616
+      spritesheet_personagem_8: -6583665645401564028
+      spritesheet_personagem_9: 8477419860720501325
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
